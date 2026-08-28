@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.drashraffouad.com/sitemap.xml
+Sitemap: https://dr-ashraf-foad.vercel.app/sitemap.xml
